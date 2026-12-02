@@ -4,21 +4,30 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Prateek: Video Research & Scriptwriting for YouTube Creators</title>
-<meta name="description" content="Prateek researches and scripts video essays: sourced evidence ledgers, opposing-view maps, and act-by-act script blueprints for YouTube creators.">
+<meta name="description" content="Sourced evidence ledgers, opposing-view maps, and act-by-act script blueprints for video essays.">
+<meta name="theme-color" content="#F3F5F4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1413" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Prateek: Video Research & Scriptwriting for YouTube Creators">
+<meta property="og:description" content="Sourced evidence ledgers, opposing-view maps, and act-by-act script blueprints for video essays.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230F5C5A'/%3E%3Ctext x='50' y='70' font-size='64' font-family='Georgia,serif' text-anchor='middle' fill='white'%3EP%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')d.dataset.theme=t}catch(e){}})()</script>
 <link rel="stylesheet" href="style.css">
+<script src="projects-data.js" defer></script>
+<script src="reviews-data.js" defer></script>
 <script src="script.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#top">Prateek<small>Video research & scriptwriting</small></a>
+    <a class="brand" href="index.html">Prateek<small>Video research & scriptwriting</small></a>
     <nav id="nav" aria-label="Primary">
-      <a href="#work">Work</a><a href="#about">About</a><a href="#services">Services</a><a href="#process">Process</a>
+      <a href="work.html">Work</a><a href="index.html#samples">Samples</a><a href="index.html#reviews">Reviews</a><a href="about.html">About</a>
       <a class="btn" href="mailto:prateekrai607@gmail.com">Get in touch</a>
     </nav>
     <div class="tools">
@@ -35,7 +44,7 @@
       <h1>Research that makes your video’s argument hard to argue with.</h1>
       <p class="lead">I research and script video essays for YouTube creators. You get a sourced evidence ledger, the strongest opposing views, and an act-by-act script blueprint you can record from.</p>
       <div class="actions">
-        <a class="btn" href="#work">View selected work</a>
+        <a class="btn" href="work.html">View selected work</a>
         <a class="btn ghost" href="mailto:prateekrai607@gmail.com">Email me</a>
       </div>
       <ul class="chips" aria-label="Topics covered">
@@ -55,96 +64,86 @@
 
 <section id="work">
   <div class="wrap">
+    <div class="sec-head"><h2>Selected work</h2><p>Research briefs for creators in health, fitness, media, and pop-culture commentary.</p></div>
+    <div class="cards" data-featured></div>
+    <noscript><p>Turn on JavaScript to browse the dossiers, or <a href="mailto:prateekrai607@gmail.com">email me</a>.</p></noscript>
+    <p class="more-row"><a class="btn ghost" href="work.html">View all work</a></p>
+  </div>
+</section>
+
+<section id="samples">
+  <div class="wrap">
     <div class="sec-head">
-      <h2>Selected work</h2>
-      <p>Four research briefs for creators in fitness, health, and pop-culture commentary.</p>
+      <h2>A closer look</h2>
+      <p>Short excerpts from the briefs above, laid out the way they appear in a dossier.</p>
     </div>
-    <div class="cards">
-      <article class="card">
-        <div class="cat">Health and culture</div>
-        <h3>The “Ozempic Body” backlash and the end of “proof of work”</h3>
-        <p class="meta">For Sincerely, Sincere &middot; 14–18 minute video essay</p>
-        <p>Pairs clinical data on muscle loss during GLP-1 weight loss with an analysis of why visible transformations now draw suspicion.</p>
-        <ul>
-          <li>Three peer-reviewed sources, including STEP 1 body-composition data showing about 40% of weight lost was lean tissue</li>
-          <li>Reddit discourse archive from r/Fitness and r/loseit</li>
-          <li>Five-act timeline with cold-open hook and production cues</li>
+    <div class="tabs">
+      <div class="tablist" role="tablist" aria-label="Parts of a dossier">
+        <button type="button" role="tab" id="tab-1" aria-controls="panel-1" aria-selected="true">Evidence</button>
+        <button type="button" role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false" tabindex="-1">Opposing views</button>
+        <button type="button" role="tab" id="tab-3" aria-controls="panel-3" aria-selected="false" tabindex="-1">Clip log</button>
+        <button type="button" role="tab" id="tab-4" aria-controls="panel-4" aria-selected="false" tabindex="-1">Script blueprint</button>
+      </div>
+      <div class="panel" role="tabpanel" id="panel-1" aria-labelledby="tab-1">
+        <p class="note">From the Ozempic dossier. Every study gets the same four-part treatment.</p>
+        <dl class="kv">
+          <dt>Source</dt><dd>STEP 1 body-composition sub-study</dd>
+          <dt>Finding</dt><dd>When people lost weight on semaglutide without a lifting plan, about 40% of the weight lost was lean tissue.</dd>
+          <dt>Say it on camera</dt><dd>Lose 40 pounds this way and roughly 16 of them can be muscle.</dd>
+          <dt>Why it matters</dt><dd>Lean tissue supports resting metabolic rate and posture, so losing it changes more than the number on the scale.</dd>
+        </dl>
+      </div>
+      <div class="panel" role="tabpanel" id="panel-2" aria-labelledby="tab-2" hidden>
+        <p class="note">From the CORTIS brief. Each controversy is shown from both sides.</p>
+        <div class="case">
+          <h3>A holiday reel</h3>
+          <div class="pair">
+            <div><b>Criticism</b>Black fans said the reel stereotyped street culture.</div>
+            <div><b>Defense</b>Fans said the members were joining a viral TikTok trend.</div>
+          </div>
+        </div>
+        <div class="case">
+          <h3>A rapper’s public response</h3>
+          <div class="pair">
+            <div><b>Criticism</b>Many agreed with his wider point about labels repackaging underground Black rap.</div>
+            <div><b>Defense</b>Fans saw the reaction as harsh toward a teenager who had shared his song.</div>
+          </div>
+          <p class="why">Why it matters: it sets individual intent against how the industry works.</p>
+        </div>
+      </div>
+      <div class="panel" role="tabpanel" id="panel-3" aria-labelledby="tab-3" hidden>
+        <p class="note">From the CORTIS brief. Every clip gets a timecode, an angle, and a use.</p>
+        <ul class="log">
+          <li><time>09:10</time><div><strong>Long-form interview &middot; Credits Black artists</strong><span>Shows the group openly names Memphis rap and phonk as influences.</span></div></li>
+          <li><time>10:08</time><div><strong>Long-form interview &middot; Counter-argument</strong><span>A Black collaborator co-signs the group’s work on camera.</span></div></li>
+          <li><time>15:39</time><div><strong>Podcast interview &middot; Aesthetic and branding</strong><span>A line about genre-borrowing that is worth unpacking.</span></div></li>
+          <li><time>06:33</time><div><strong>Video interview &middot; Controversy</strong><span>The group addresses the sagging-pants criticism in its own words.</span></div></li>
         </ul>
-        <div class="tags"><span class="tag">Evidence ledger</span><span class="tag">Discourse analysis</span><span class="tag">Script blueprint</span></div>
-      </article>
-      <article class="card">
-        <div class="cat">Nutrition science</div>
-        <h3>The oral bioavailability fallacy</h3>
-        <p class="meta">For Coach Kolton &middot; Executive production brief</p>
-        <p>Explains why high-dose mineral supplements often fail to move blood panels, using how gut transporters and hormone feedback limit absorption.</p>
-        <ul>
-          <li>Two tested hooks: a contrarian data opener and a visual “bouncer” metaphor</li>
-          <li>Comparison matrix for zinc and copper, iron and hepcidin, and magnesium forms</li>
-          <li>Three-tier biomarker decision tree plus animation directives</li>
-        </ul>
-        <div class="tags"><span class="tag">Hook testing</span><span class="tag">Decision tree</span><span class="tag">Visual directives</span></div>
-      </article>
-      <article class="card">
-        <div class="cat">Cultural criticism</div>
-        <h3>The “return to whiteness” celebrity rebrand</h3>
-        <p class="meta">Video essay research dossier</p>
-        <p>Connects three case studies, Kylie Jenner, Ariana Grande, and Billie Eilish, into one thesis about how pop culture rewards white stars for entering and leaving Black aesthetics.</p>
-        <ul>
-          <li>Four-stage PR cycle and a comparison matrix across fashion, voice, and streetwear</li>
-          <li>Library of timestamped before-and-after clips</li>
-          <li>Counterpoints included for balance, plus fair-use and Content ID guidance</li>
-        </ul>
-        <div class="tags"><span class="tag">Clip library</span><span class="tag">Balanced framing</span><span class="tag">Fair-use notes</span></div>
-      </article>
-      <article class="card">
-        <div class="cat">Music and culture</div>
-        <h3>CORTIS: influences, aesthetics, and appropriation allegations</h3>
-        <p class="meta">Research brief &middot; November 2026</p>
-        <p>Asks whether crediting Black artists is enough when a K-pop group is built inside a major-label idol system.</p>
-        <ul>
-          <li>Eleven timestamped primary-source interview clips tagged by script angle</li>
-          <li>Four controversies, each with the criticism and the fan defense</li>
-          <li>Scan of existing YouTube coverage to find the gap</li>
-        </ul>
-        <div class="tags"><span class="tag">Primary sources</span><span class="tag">Both-sides mapping</span><span class="tag">Competitive scan</span></div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="about">
-  <div class="wrap about">
-    <p>I’m Prateek. I help YouTube creators back their opinions with evidence before they ever hit record.</p>
-    <div>
-      <p>My briefs are written for the creator’s own voice. The research does the heavy lifting, and the script blueprint leaves room for your humor and conviction.</p>
-      <p>I include the opposing view in every dossier, because the comments section will find it anyway.</p>
+      </div>
+      <div class="panel" role="tabpanel" id="panel-4" aria-labelledby="tab-4" hidden>
+        <p class="note">From the Ozempic dossier. A five-act structure with timings.</p>
+        <ol class="timeline">
+          <li><time>00:00–03:00</time><div><strong>Act I: The cultural rupture</strong><span>A cold open that contrasts old and new reactions to a transformation.</span></div></li>
+          <li><time>03:00–07:00</time><div><strong>Act II: The clinical reality</strong><span>The body-composition data, turned into a story.</span></div></li>
+          <li><time>07:00–11:00</time><div><strong>Act III: The frictionless shortcut</strong><span>Why suppressing appetite is not the same as building discipline.</span></div></li>
+          <li><time>11:00–14:30</time><div><strong>Act IV: The sociological mirror</strong><span>Why people resent visible effort.</span></div></li>
+          <li><time>14:30–17:00</time><div><strong>Act V: The verdict</strong><span>A closing argument and a clear call to action.</span></div></li>
+        </ol>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="services">
+<section id="reviews">
   <div class="wrap">
-    <div class="sec-head"><h2>What you get</h2><p>Each brief is organized so you can start recording without extra prep.</p></div>
-    <div class="grid">
-      <div><h3>Evidence ledgers</h3><p>Peer-reviewed sources, each with a note on how to say it on camera.</p></div>
-      <div><h3>Opposing-view maps</h3><p>The strongest criticism and defense, so your script holds up in the comments.</p></div>
-      <div><h3>Clip libraries</h3><p>Primary-source moments logged by timecode and script angle.</p></div>
-      <div><h3>Script blueprints</h3><p>Act-by-act timelines with hooks, transitions, and a closing argument.</p></div>
-      <div><h3>Production cues</h3><p>B-roll, graphics, lower-third citations, and delivery direction.</p></div>
-      <div><h3>Fair-use guidance</h3><p>Practical steps for clip length, audio, and pre-publish checks.</p></div>
+    <div class="sec-head"><h2>Client reviews</h2><p>What creators say after working together.</p></div>
+    <div class="reviews" data-reviews></div>
+    <div class="empty" data-reviews-empty hidden>
+      <h3>Reviews are on the way</h3>
+      <p>I’m collecting feedback from current clients. Want to be one of them?</p>
+      <a class="btn" href="mailto:prateekrai607@gmail.com">Start a project</a>
     </div>
-  </div>
-</section>
-
-<section id="process">
-  <div class="wrap">
-    <div class="sec-head"><h2>How a project runs</h2><p>The same four steps each time, adjusted to your voice.</p></div>
-    <ol class="steps">
-      <li><strong>Find the tension</strong><span>Define the claim your video makes and the best reason people might disagree.</span></li>
-      <li><strong>Build the ledger</strong><span>Collect studies, interviews, and community discussion, then check each against its source.</span></li>
-      <li><strong>Shape the argument</strong><span>Turn the material into matrices, hooks, and an act-by-act structure.</span></li>
-      <li><strong>Hand off to production</strong><span>Add visual directions and editing notes so recording and cutting move quickly.</span></li>
-    </ol>
+    <p class="more-row"><button class="btn ghost" type="button" data-reviews-more hidden>Show more reviews</button></p>
   </div>
 </section>
 
@@ -156,8 +155,9 @@
         <p>Send me the topic and the channel it’s for. I’ll reply with scope and timing.</p>
         <ul class="social" aria-label="Social profiles"><li><a href="https://x.com/prati_eek" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>X</span></a></li><li><a href="https://www.instagram.com/rieeeeeetard/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a></li><li><a href="https://github.com/pratieeek" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.4-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg><span>GitHub</span></a></li></ul>
       </div>
-      <div>
+      <div class="cta-actions">
         <a class="btn" href="mailto:prateekrai607@gmail.com">Email Prateek</a>
+        <button class="btn alt" id="copy" type="button" data-copy="prateekrai607@gmail.com" aria-live="polite">Copy email</button>
         <small>prateekrai607@gmail.com</small>
       </div>
     </div>
@@ -168,9 +168,10 @@
 <footer>
   <div class="wrap">
     <div>Prateek &middot; Video research and scriptwriting</div>
-    <nav aria-label="Footer"><a href="#work">Work</a><a href="#about">About</a><a href="#services">Services</a><a href="mailto:prateekrai607@gmail.com">Contact</a></nav>
+    <nav aria-label="Footer"><a href="work.html">Work</a><a href="about.html">About</a><a href="index.html#reviews">Reviews</a><a href="about.html#faq">FAQ</a><a href="mailto:prateekrai607@gmail.com">Contact</a></nav>
     <ul class="social" aria-label="Social profiles"><li><a href="https://x.com/prati_eek" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span>X</span></a></li><li><a href="https://www.instagram.com/rieeeeeetard/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a></li><li><a href="https://github.com/pratieeek" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.4-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg><span>GitHub</span></a></li></ul>
   </div>
 </footer>
+<button class="to-top" id="to-top" type="button" aria-label="Back to top" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 </body>
 </html>
